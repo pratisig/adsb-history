@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-12T11:07:45.609Z",
+  "ok": true,
+  "url": "https://opensky-network.org/api/states/all",
+  "total": 6635,
+  "served": 6635,
+  "servedUpdated": "2026-12-12T11:07:45.000Z",
+  "errors": [
+    "https://api.adsb.lol/v2/point/0/0/20000 : HTTP 403",
+    "https://api.adsb.lol/v2/point/0/0/20000 : HTTP 403 (2e essai)"
+  ]
+}

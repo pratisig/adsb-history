@@ -1,0 +1,76 @@
+{
+  "generated": "2026-12-12T11:07:45.616Z",
+  "repo": "pratisig/adsb-history",
+  "zones": [
+    {
+      "id": "dakar",
+      "label": "Dakar",
+      "lat": 14.74,
+      "lon": -17.49,
+      "radius": 150,
+      "provider": "adsb.lol",
+      "updated": "2026-12-12T11:07:45.610Z",
+      "first": "2026-12-12T11:00:13.000Z",
+      "last": "2026-12-12T11:07:43.000Z",
+      "rows": 22,
+      "aircraft": 2
+    },
+    {
+      "id": "saint-louis",
+      "label": "Saint-Louis (Sénégal)",
+      "lat": 16.03,
+      "lon": -16.5,
+      "radius": 100,
+      "provider": "adsb.lol",
+      "updated": "2026-12-12T11:07:45.610Z",
+      "first": "2026-12-12T11:00:13.000Z",
+      "last": "2026-12-12T11:01:43.000Z",
+      "rows": 3,
+      "aircraft": 1
+    },
+    {
+      "id": "ziguinchor",
+      "label": "Ziguinchor (Sénégal)",
+      "lat": 12.56,
+      "lon": -16.27,
+      "radius": 100,
+      "provider": "adsb.lol",
+      "updated": "2026-12-12T11:07:45.611Z",
+      "first": "2026-12-12T11:00:13.000Z",
+      "last": "2026-12-12T11:07:43.000Z",
+      "rows": 19,
+      "aircraft": 3
+    },
+    {
+      "id": "paris",
+      "label": "Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "radius": 150,
+      "provider": "adsb.lol",
+      "updated": "2026-12-12T11:07:45.612Z",
+      "first": "2026-12-12T11:00:13.000Z",
+      "last": "2026-12-12T11:07:43.000Z",
+      "rows": 2745,
+      "aircraft": 318
+    },
+    {
+      "id": "montreal",
+      "label": "Montréal",
+      "lat": 45.47,
+      "lon": -73.74,
+      "radius": 150,
+      "provider": "adsb.lol",
+      "updated": "2026-12-12T11:07:45.614Z",
+      "first": "2026-12-12T11:00:13.000Z",
+      "last": "2026-12-12T11:07:43.000Z",
+      "rows": 283,
+      "aircraft": 32
+    }
+  ],
+  "world": {
+    "updated": "2026-12-12T11:07:45.000Z",
+    "total": 6635,
+    "aircraft": 6635
+  }
+}
