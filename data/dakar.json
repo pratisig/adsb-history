@@ -1,0 +1,1 @@
+{"zone":{"id":"dakar","label":"Dakar","lat":14.74,"lon":-17.49,"radius":150},"updated":"2026-12-19T12:52:14.515Z","provider":"adsb.lol","providerId":"adsblol","windowMinutes":180,"fields":["t","hex","flight","reg","type","category","military","lat","lon","alt","gs","track","squawk"],"first":null,"last":null,"rows":0,"aircraft":0,"errors":[],"samples":[]}
