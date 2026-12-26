@@ -1,0 +1,1 @@
+{"zone":{"id":"saint-louis","label":"Saint-Louis (Sénégal)","lat":16.03,"lon":-16.5,"radius":100},"updated":"2026-12-26T19:55:12.410Z","provider":"adsb.lol","providerId":"adsblol","windowMinutes":180,"fields":["t","hex","flight","reg","type","category","military","lat","lon","alt","gs","track","squawk"],"first":null,"last":null,"rows":0,"aircraft":0,"errors":[],"samples":[]}
